@@ -47,6 +47,8 @@ For all tabular output (XLS, CVS, TSV), no transformation
 
 For HTML output transform a string with separtors to unodered list
 
-# "sparql"
+# "sparql" (not yet implemented)
 
-> for HTML output transform SPARQL query to small result interface with pagination and filter
+For HTML output, transform SPARQL query to small result interface with pagination and filter
+For all RDF output (RDF, NQ, TRIG, N3, etc.), transform SPARQL to triplets
+For all tabular output (XLS, CVS, TSV), no transformation 
