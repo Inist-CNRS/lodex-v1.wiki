@@ -4,7 +4,7 @@
 ## baseURL 
 base URL for the URIs (by default: http://127.0.0.1:3000)
 
-# Optional options
+# Standard options
 
 ## access
 array of objects containing :
