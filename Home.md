@@ -1,7 +1,7 @@
 
 # Technicals specs
 
-* [Output file formats(https://github.com/Inist-CNRS/lodex/wiki/Output-formats)
+* [Output file formats](https://github.com/Inist-CNRS/lodex/wiki/Output-formats)
 * [Input file formats](https://github.com/Inist-CNRS/lodex/wiki/Input-formats)
 * [Resource field formats](https://github.com/Inist-CNRS/lodex/wiki/Resource-field-formats)
 * [Field properties](https://github.com/Inist-CNRS/lodex/wiki/Field-properties)
