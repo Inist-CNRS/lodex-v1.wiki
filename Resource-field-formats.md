@@ -1,6 +1,6 @@
 With Lodex, it is possible to choose the display format of field value. A field value is the "Object" for a triple (subject-predicate-object). The format directly depends of the export format.
 
-There are usually 2 different cases, for HTML export et for all others cases. In the prototype,[ HTML transformation](https://github.com/Inist-CNRS/lodex/blob/v1.0.12/app/downloaders/format.js) is made by a dedicated [web component](https://github.com/Inist-CNRS/lodex/tree/v1.0.12/app/components).
+There are usually 2 differents cases, for HTML export and for all others cases. In the prototype,[ HTML transformation](https://github.com/Inist-CNRS/lodex/blob/v1.0.12/app/downloaders/format.js) is made by a dedicated [web component](https://github.com/Inist-CNRS/lodex/tree/v1.0.12/app/components).
 
 # raw (default format)
 
@@ -33,7 +33,7 @@ no transformation
 * For HTML output transform uri to href link with icon and text label
 * For all others cases, no transformation
 
-# "embeduri"
+# embeduri
 
 * For HTML output transform uri to a frame with title, link and description
 * For all others cases, no transformation
