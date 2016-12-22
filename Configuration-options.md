@@ -14,6 +14,17 @@ plain: password in plain text
 display: real name, as displayed in the application
 ```
 
+## ark
+array of objects containing :
+```
+naan: 
+subpublisher: 
+```
+
+## Piwik Code
+
+String contains the piwik code.
+
 # Advanced options
 
 ## connectionURI
