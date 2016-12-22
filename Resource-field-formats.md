@@ -38,17 +38,18 @@ no transformation
 * For HTML output transform uri to a frame with title, link and description
 * For all others cases, no transformation
 
-# "istex"
+# istex
 
 * For HTML output, transform elastic query to small result interface with pagination and filter
 * For all RDF output (RDF, NQ, TRIG, N3, etc.),  transform elastic query to triplets with ISTEX identifiers
 * For all tabular output (XLS, CVS, TSV), no transformation 
 
-# "bag"
+# bag
 
 * For HTML output transform a string with separtors to unodered list
+* For all others cases, no transformation
 
-# "sparql" (not yet implemented)
+# sparql (not yet implemented)
 
 * For HTML output, transform SPARQL query to small result interface with pagination and filter
 * For all RDF output (RDF, NQ, TRIG, N3, etc.), transform SPARQL to triplets
