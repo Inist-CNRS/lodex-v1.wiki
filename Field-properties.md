@@ -6,37 +6,57 @@ Code source references :
  * [JBJ core package documentation](https://github.com/Inist-CNRS/node-jbj)
 
 
-Required characteristics :
-“label”
-> a free title for the field
-“scheme”
-> the URI of a property (maybe found on the LoV with the search API http://lov.okfn.org/dataset/lov/api#searchVocabsv2)
-“type”
-the URI of an XML Schema type (string, boolean, decimal, float, double, duration, dateTime, time, date, ...)
-“content”
-> the content of the field
-"cover" (Could be  improved andor renamed)
-> dataset :  the field is shared by all dataset resources
-> collection :  the field is present in all dataset resources
-> document :  the field exists only in just one resource
+# Required properties :
+
+## “label”
+a free title for the field
+
+## “scheme”
+The URI of a property (maybe found on the LoV with the search API http://lov.okfn.org/dataset/lov/api#searchVocabsv2)
+
+## “type”
+The URI of an XML Schema type (string, boolean, decimal, float, double, duration, dateTime, time, date, ...)
+
+## “content”
+The content of the field
+
+## "cover" 
+They are 3 levels of cover:
+ * dataset :  the field is shared by all dataset resources
+ * collection :  the field is present in all dataset resources
+ * document :  the field exists only in just one resource
 
 
-Optional characteristics :
-"format"
-> choose an display format (see output resource format)
-"formatOptions"
-> Specifies particular options fr the display format
-"displayAreas" (Could be improved)
-> indicates if the field should be displayed in a dedicated area
-“settings” (Could be improved)
-> Directives (ex: 'noindex', 'private', etc. ) to configure the search engine, the storage engine. It’s like the HTML meta tag “robots”
-"complete" (Could be renamed)
-> A field identifier that indicates that this field completes or specifies another field
-"composedOf" (Could be renamed)
-> An array of field identifiers indicates that this field is composed by the calculation of all the fields specified in the array
-"position" (Could be improved and renamed)
-> Indicate the position of the field in the list
+# Optionals properties :
 
+## "format"
+choose an display format (see output resource format)
 
-Code source references :
-Exhaustive example for all field types
+## "formatOptions"
+Specifies particular options fr the display format
+
+## "displayAreas" 
+_(Could be improved)_
+
+indicates if the field should be displayed in a dedicated area
+
+## “settings” 
+_(Could be improved)_
+
+Directives (ex: 'noindex', 'private', etc. ) to configure the search engine, the storage engine. It’s like the HTML meta tag “robots”
+
+## "complete" 
+_(Could be renamed)_
+
+A field identifier that indicates that this field completes or specifies another field
+
+## "composedOf" 
+_(Could be renamed)_
+
+An array of field identifiers indicates that this field is composed by the calculation of all the fields specified in the array
+
+## "position" 
+_(Could be improved and renamed)_
+
+Indicate the position of the field in the list
+
