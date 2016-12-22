@@ -23,7 +23,8 @@ for all others cases, no transformation
 
 # "chart" (experimental)
 
- for HTML output build some charts
+For output HTML generate graphics from an API REST giving access to [MongoDB operators](https://github.com/Inist-CNRS/lodex/tree/v1.0.12/app/operators) as is done in [ezvis](https://ezvis.readthedocs.io/en/latest/Dashboard/)
+for all others cases, REST API URL
 
 # "picture"
 
