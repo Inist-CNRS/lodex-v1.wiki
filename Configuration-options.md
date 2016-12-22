@@ -9,7 +9,7 @@ base URL for the URIs (by default: http://127.0.0.1:3000)
 ## access
 array of objects containing :
 ```
-login
+login : 
 plain: password in plain text
 display: real name, as displayed in the application
 ```
@@ -17,9 +17,14 @@ display: real name, as displayed in the application
 ## ark
 array of objects containing :
 ```
-naan: 
-subpublisher: 
+naan: 12345
+subpublisher: XYZ 
 ```
+
+## itemsPerPage
+
+Set how many resources should be displayed in the dataset page. (by default : 20)
+
 
 ## Piwik Code
 
