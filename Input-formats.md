@@ -32,6 +32,13 @@ References :
 
 Should be an array
 
+# JBX
+
+Internal format, that provide JSON streaming import/export without JSON Parsing. 
+
+References : 
+ - [JBX Loader](https://github.com/Inist-CNRS/lodex/blob/v1.0.12/app/loaders/jdx.js)
+
 # N-Quads or N-Triples nq | nt
 
 Warning : one resource corresponding to lines with the same subject (first column)
