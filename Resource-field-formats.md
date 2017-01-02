@@ -1,6 +1,6 @@
-With Lodex, it is possible to choose the display format of field value. A field value is the "Object" for a triple (subject-predicate-object). The format directly depends of the export format.
+With Lodex, it is possible to choose the display format of a field value. A field value is the "Object" for a triple (subject-predicate-object). The format directly depends of the export format.
 
-There are usually 2 differents cases, for HTML export and for all others cases. In the prototype,[ HTML transformation](https://github.com/Inist-CNRS/lodex/blob/v1.0.12/app/downloaders/format.js) is made by a dedicated [web component](https://github.com/Inist-CNRS/lodex/tree/v1.0.12/app/components).
+There are usually 2 different cases, for HTML export and for all other cases. In the prototype, [HTML transformation](https://github.com/Inist-CNRS/lodex/blob/v1.0.12/app/downloaders/format.js) is made by a dedicated [web component](https://github.com/Inist-CNRS/lodex/tree/v1.0.12/app/components).
 
 # raw (default format)
 
@@ -41,16 +41,16 @@ no transformation
 # istex
 
 * For HTML output, transform elastic query to small result interface with pagination and filter
-* For all RDF output (RDF, NQ, TRIG, N3, etc.),  transform elastic query to triplets with ISTEX identifiers
-* For all tabular output (XLS, CVS, TSV), no transformation 
+* For all RDF output (RDF, NQ, TRIG, N3, etc.), transform elastic query to triples with ISTEX identifiers
+* For all tabular output (XLS, CVS, TSV), no transformation
 
 # bag
 
-* For HTML output transform a string with separtors to unodered list
+* For HTML output transform a JSON array to unordered list (or to a comma separated list if `inline` option is set to `true`)
 * For all others cases, no transformation
 
 # sparql (not yet implemented)
 
 * For HTML output, transform SPARQL query to small result interface with pagination and filter
-* For all RDF output (RDF, NQ, TRIG, N3, etc.), transform SPARQL to triplets
-* For all tabular output (XLS, CVS, TSV), no transformation 
+* For all RDF output (RDF, NQ, TRIG, N3, etc.), transform SPARQL to triples
+* For all tabular output (XLS, CVS, TSV), no transformation
