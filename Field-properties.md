@@ -4,6 +4,7 @@ Code source references :
  * [JBJ - playground](http://inist-cnrs.github.io/jbj-playground/)
  * [All JBJ extensions](https://github.com/Inist-CNRS?q=node-jbj-)
  * [JBJ core package documentation](https://github.com/Inist-CNRS/node-jbj)
+ * [JBJ Dojo](http://inist-cnrs.github.io/jbj-playground/dojo/1.html#/) (French)
 
 
 # Required properties :
@@ -17,45 +18,68 @@ The URI of a property (maybe found on the LoV with the search API http://lov.okf
 ## “type”
 The URI of an XML Schema type (string, boolean, decimal, float, double, duration, dateTime, time, date, ...)
 
+> Note of @parmentf: I don't think this field is still required!
+
 ## “content”
 The content of the field
 
-## "cover" 
-They are 3 levels of cover:
- * dataset :  the field is shared by all dataset resources
- * collection :  the field is present in all dataset resources
- * document :  the field exists only in just one resource
+## "cover"
+There are 3 levels of cover:
+ * `dataset` :  the field is shared by all dataset resources
+ * `collection` :  the field is present in all dataset resources
+ * `document` :  the field exists only in just one resource
 
 
-# Optionals properties :
+# Optional properties :
 
 ## "format"
-choose an display format (see output resource format)
+choose a display format (see [resource format](Resource-field-formats))
 
 ## "formatOptions"
-Specifies particular options fr the display format
+Object that specifies particular options for the display format
 
-## "displayAreas" 
+## "displayAreas"
 _(Could be improved)_
 
-indicates if the field should be displayed in a dedicated area
+indicates if the field should be displayed in a dedicated area, by specifying a `true` or `false` for value for the name of the area.
 
-## “settings” 
+Example (here, the field will not be displayed in the `facet` area, but will be in the `table` area):
+
+```json
+   "c1": {
+      "label": "Nom de la catégorie",
+      "scheme": "http://purl.org/dc/terms/title",
+      "type": "https://www.w3.org/TR/xmlschema-2/#string",
+      "format": "raw",
+      "lang": "en",
+      "displayAreas": {
+        "facet": false,
+        "table": true
+      },
+      "content<": {
+        "get": "_content.json.Titre"
+      }
+    },
+```
+
+## “settings”
 _(Could be improved)_
 
 Directives (ex: 'noindex', 'private', etc. ) to configure the search engine, the storage engine. It’s like the HTML meta tag “robots”
 
-## "complete" 
+> Note of @parmentf: `noindex` was still a property, last time I used it in `wos-category`).
+
+## "complete"
 _(Could be renamed)_
 
-A field identifier that indicates that this field completes or specifies another field
+A field identifier that indicates that this field completes or specifies another field.
 
-## "composedOf" 
+## "composedOf"
 _(Could be renamed)_
 
-An array of field identifiers indicates that this field is composed by the calculation of all the fields specified in the array
+An array of field identifiers indicating that this field is composed by the calculation(?) of all the fields specified in the array
 
-## "position" 
+## "position"
 _(Could be improved and renamed)_
 
 Indicate the position of the field in the list
