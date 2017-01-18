@@ -79,6 +79,24 @@ _(Could be renamed)_
 
 An array of field identifiers indicating that this field is composed by the calculation(?) of all the fields specified in the array
 
+Example :
+
+```json
+"c6": {
+			"composedOf" : ["c7", "c8"],
+			"label" : "Director",
+			"scheme" : "http://purl.org/ontology/bibo/director",
+			"type" : "https://www.w3.org/TR/xmlschema-2/#string",
+			"displayAreas" : {
+				"facet" : true,
+				"table" : true
+			},
+			"content<": {
+				"join": " ",
+				"prepend" : "Mr. "
+			}
+		},
+```
 ## "position"
 _(Could be improved and renamed)_
 
