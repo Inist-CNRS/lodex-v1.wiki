@@ -74,6 +74,19 @@ _(Could be renamed)_
 
 A field identifier that indicates that this field completes or specifies another field.
 
+Example : 
+
+```json
+"c11": {
+			"complete" : "c10",
+			"label": "IMDB contributor rating",
+			"scheme": "http://purl.org/dc/terms/source",
+			"type": "https://www.w3.org/TR/xmlschema-2/#string",
+			"format" : "raw",
+			"content": "IMdb"
+		},
+```
+
 ## "composedOf"
 _(Could be renamed)_
 
